@@ -1,0 +1,6 @@
+# Dépendances principales (Python 3.10 ou plus récent).
+#
+# On reste volontairement sous OpenCV 5 : la version 5 a supprimé
+# cv2.CascadeClassifier et ne fournit plus les fichiers Haar Cascade.
+opencv-python>=4.8,<5
+numpy>=1.24

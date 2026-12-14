@@ -1,0 +1,6 @@
+# Outils uniquement nécessaires pour régénérer les figures, le rapport
+# et l'exécutable autonome. L'application elle-même n'en a pas besoin.
+-r requirements.txt
+matplotlib>=3.7
+# Construction de l'exécutable Windows / macOS / Linux (facultatif) :
+pyinstaller>=6.10

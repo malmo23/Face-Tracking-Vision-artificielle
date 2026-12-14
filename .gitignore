@@ -1,0 +1,32 @@
+# Environnements virtuels
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Sorties générées à l'exécution (vidéos annotées, captures, CSV, JSON)
+output/
+!output/.gitkeep
+
+# Construction de l'exécutable (PyInstaller)
+build/
+dist/
+# Fichiers de snapshot temporaires
+_snapshots/
+_*.py
+
+# Système
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Excel macros
+*.xlsm
+*.xlsb
